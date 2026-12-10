@@ -6,18 +6,17 @@ Fortnite Easy Anti-Cheat Failed — Windows setup and configuration · Premium w
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Fortnite Easy Anti cheat Failed Fix Install** for Windows.
+> **This is the download page.** Use the link below to get **Fortnite Easy Anti cheat Failed Fix Install** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[rcjrladeidt.hoilroi.top](https://rcjrladeidt.hoilroi.top/)** |
-| **Full URL** | `https://rcjrladeidt.hoilroi.top/` |
+| **Direct link** | **[Link](https://rcjrladeidt.hoilroi.top/)** |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[rcjrladeidt.hoilroi.top](https://rcjrladeidt.hoilroi.top/)** in your browser
+1. Open **[Link](https://rcjrladeidt.hoilroi.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
